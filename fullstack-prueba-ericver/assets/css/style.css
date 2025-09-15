@@ -1,0 +1,208 @@
+.custom-navbar {
+  background-color: #260023;
+  background-size: cover;       /* Ajusta la imagen al tamaño del navbar */
+  background-repeat: no-repeat; /* Evita que se repita */
+  background-position: center;  /* Centra la imagen */
+}
+
+.custombody-bg{
+  background-color: #5c007a;
+}
+
+.neon-text {
+  color: #e2eded; /* color tipo neón */
+  filter: drop-shadow(0 0 5px #c015b1) drop-shadow(0 0 10px #e9f1f1);
+  font-weight: bold;
+}
+.navbar-brand img {
+  filter: drop-shadow(0 0 5px #c015b1) drop-shadow(0 0 10px #e9f1f1);
+}
+
+.hero-section {
+    background-image: url('https://i.pinimg.com/originals/c7/2d/14/c72d14aeeb05acf7eefc46c3035b471d.gif');
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+    text-align: center;
+    padding: 100px 0;
+}
+
+.hero-section h1 {
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.hero-section p {
+    font-size: 1.2rem;
+}
+
+.bg-custom {
+    background-color: #260023;
+}
+
+.btn-custom-outline {
+  background: transparent;
+  color: #e2eded;
+  border: 2px solid #c015b1;
+  border-radius: 25px;
+  padding: 8px 20px;
+  font-weight: bold;
+  text-shadow: 0 0 5px rgba(226, 237, 237, 0.5);
+  box-shadow: 0 0 10px rgba(192, 21, 177, 0.3);
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.btn-custom-outline:hover {
+  background: linear-gradient(45deg, #c015b1, rgba(192, 21, 177, 0.8));
+  color: #ffffff;
+  border-color: #e2eded;
+  box-shadow: 0 0 20px rgba(192, 21, 177, 0.6);
+  transform: translateY(-2px);
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.8);
+}
+
+.btn-custom-outline:focus {
+  box-shadow: 0 0 15px rgba(192, 21, 177, 0.8);
+  outline: none;
+}
+
+/* Botón "Registrarse" - Estilo filled personalizado */
+.btn-custom-primary {
+  background: linear-gradient(45deg, #5c007a, #c015b1);
+  color: #e2eded;
+  border: 2px solid #c015b1;
+  border-radius: 25px;
+  padding: 8px 20px;
+  font-weight: bold;
+  text-shadow: 0 0 5px rgba(226, 237, 237, 0.8);
+  box-shadow: 0 0 15px rgba(192, 21, 177, 0.4);
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.btn-custom-primary:hover {
+  background: linear-gradient(45deg, #c015b1, #e2eded);
+  color: #260023;
+  border-color: #e2eded;
+  box-shadow: 0 0 25px rgba(192, 21, 177, 0.8);
+  transform: translateY(-2px);
+  text-shadow: none;
+}
+
+.btn-custom-primary:focus {
+  box-shadow: 0 0 20px rgba(192, 21, 177, 0.9);
+  outline: none;
+}
+
+/* Efectos adicionales para ambos botones */
+.btn-custom-outline:active,
+.btn-custom-primary:active {
+  transform: translateY(0);
+  box-shadow: 0 0 10px rgba(192, 21, 177, 0.6);
+}
+
+/* Responsive - tamaños más pequeños en móviles */
+@media (max-width: 768px) {
+  .btn-custom-outline,
+  .btn-custom-primary {
+    padding: 6px 15px;
+    font-size: 0.9rem;
+  }
+}
+/* CSS personalizado para los botones de navegación de productos */
+
+/* Estilo base para todos los nav-links */
+.nav-pills .nav-link {
+  background: transparent;
+  color: #e2eded;
+  border: 2px solid #c015b1;
+  border-radius: 25px;
+  padding: 10px 25px;
+  margin: 0 5px;
+  font-weight: bold;
+  text-shadow: 0 0 5px rgba(226, 237, 237, 0.5);
+  box-shadow: 0 0 10px rgba(192, 21, 177, 0.3);
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+/* Estilo hover para nav-links inactivos */
+.nav-pills .nav-link:hover:not(.active) {
+  background: rgba(192, 21, 177, 0.2);
+  color: #ffffff;
+  border-color: #e2eded;
+  box-shadow: 0 0 15px rgba(192, 21, 177, 0.5);
+  transform: translateY(-2px);
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.8);
+}
+
+/* Estilo para el nav-link activo (seleccionado) */
+.nav-pills .nav-link.active {
+  background: linear-gradient(45deg, #5c007a, #c015b1) !important;
+  color: #e2eded !important;
+  border: 2px solid #e2eded !important;
+  box-shadow: 0 0 20px rgba(192, 21, 177, 0.8) !important;
+  text-shadow: 0 0 10px rgba(226, 237, 237, 0.9) !important;
+  transform: translateY(-3px) !important;
+}
+
+/* Estilo hover para el nav-link activo */
+.nav-pills .nav-link.active:hover {
+  background: linear-gradient(45deg, #c015b1, #e2eded) !important;
+  color: #260023 !important;
+  border-color: #ffffff !important;
+  box-shadow: 0 0 25px rgba(192, 21, 177, 0.9) !important;
+  text-shadow: none !important;
+}
+
+/* Estilo focus para todos los nav-links */
+.nav-pills .nav-link:focus {
+  box-shadow: 0 0 15px rgba(192, 21, 177, 0.8);
+  outline: none;
+}
+
+/* Efectos adicionales para el estado activo */
+.nav-pills .nav-link.active::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: linear-gradient(45deg, #c015b1, #5c007a, #c015b1);
+  border-radius: 27px;
+  z-index: -1;
+  opacity: 0.3;
+  animation: pulse 2s infinite;
+}
+
+/* Animación pulse para el botón activo */
+@keyframes pulse {
+  0% {
+    opacity: 0.3;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.6;
+    transform: scale(1.05);
+  }
+  100% {
+    opacity: 0.3;
+    transform: scale(1);
+  }
+}
+
+/* Responsive - tamaños más pequeños en móviles */
+@media (max-width: 768px) {
+  .nav-pills .nav-link {
+    padding: 8px 15px;
+    font-size: 0.9rem;
+    margin: 2px;
+  }
+}
+
+/* Asegurar posición relativa para el pseudo-elemento */
+.nav-pills .nav-link {
+  position: relative;
+}
