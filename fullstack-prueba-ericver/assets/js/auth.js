@@ -1,15 +1,18 @@
-// assets/js/auth.js
-const LS = { SESSION: 'session' };
+// Clave fija para guardar la sesión en localStorage
+const SESSION_KEY = 'session';           // ← nombre de la llave: "session"
 
-export function setSession(user){
-  localStorage.setItem(LS.SESSION, JSON.stringify(user));
+// Guarda un objeto de sesión (ej: { email, role }) en localStorage
+export function setSession(session) {
+  localStorage.setItem(SESSION_KEY, JSON.stringify(session)); // ← escribe en localStorage
 }
 
-export function getSession(){
-  try { return JSON.parse(localStorage.getItem(LS.SESSION)); }
-  catch { return null; }
+// Lee la sesión desde localStorage y la convierte de texto a objeto
+export function getSession() {
+  try { return JSON.parse(localStorage.getItem(SESSION_KEY)); } // ← lee de localStorage
+  catch { return null; }                                        // 
 }
 
-export function clearSession(){
-  localStorage.removeItem(LS.SESSION);
+// Borra la sesión (logout)
+export function clearSession() {
+  localStorage.removeItem(SESSION_KEY); // ← elimina la llave "session"
 }

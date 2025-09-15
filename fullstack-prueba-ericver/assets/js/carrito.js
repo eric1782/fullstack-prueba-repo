@@ -116,3 +116,6 @@ listEl.addEventListener('click', (e) => {
   setCart(items);
   renderCart();
 });
+
+// Inicial
+renderCart();

@@ -1,45 +1,56 @@
 <!doctype html>
 <html lang="es">
 <head>
+  <!-- =========================================================
+       META + BOOTSTRAP (único CSS usado)
+     ========================================================= -->
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Geek Out! — Login</title>
-
-  <!-- Bootstrap -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
-
-  <!-- Reusa el look del Home -->
-  <link rel="stylesheet" href="assets/css/style.css">
-  <style>
-    /* Card con toque arcade suave */
-    .login-card {
-      background: rgba(20,20,20,.85);
-      border: 1px solid rgba(255,255,255,.08);
-      box-shadow: 0 10px 30px rgba(0,0,0,.45), 0 0 20px rgba(192,21,177,.2);
-      backdrop-filter: blur(3px);
-    }
-  </style>
 </head>
 
-<body class="custombody-bg d-flex align-items-center min-vh-100">
+<!-- =========================================================
+     BODY
+     - min-vh-100: ocupar alto completo
+     - d-flex + align-items-center: centrar vertical
+     - *** LÍNEA IMPORTANTE *** gradiente morado (inline)
+     - Sin navbar, como pediste
+   ========================================================= -->
+<body class="min-vh-100 d-flex align-items-center"
+      style="background: linear-gradient(135deg, #4b0f7a 0%, #6f42c1 50%, #c4b5fd 100%);">
+
   <main class="container py-5">
     <div class="row justify-content-center">
       <div class="col-sm-10 col-md-8 col-lg-6">
-        <div class="card login-card text-white p-4">
+        <!-- =====================================================
+             CARD de Login (solo Bootstrap)
+             - bg-dark text-light: contraste
+             - p-4: padding agradable
+           ===================================================== -->
+        <div class="card bg-dark text-light p-4 shadow">
           <div class="card-body">
-            <!-- Título + botón Inicio (arriba a la derecha) -->
-            <div class="d-flex justify-content-between align-items-center mb-3">
-              <h1 class="h4 m-0 neon-text">Acceso — Geek Out!</h1>
+            <!-- Título -->
+            <div class="mb-3">
+              <h1 class="h4 m-0">Acceso — Geek Out!</h1>
             </div>
 
-            <!-- Form de Login: solo validación de @duocuc.cl -->
+            <!-- =================================================
+                 FORM LOGIN (validación mínima @duocuc.cl)
+                 - id="formLogin": tu login.js se engancha aquí
+                 - pattern: valida dominio @duocuc.cl
+                 - role: user/admin
+               ================================================= -->
             <form id="formLogin" novalidate>
               <div class="mb-3">
                 <label class="form-label">Correo institucional</label>
-                <input type="email" name="email" class="form-control"
-                      placeholder="tu.nombre@duocuc.cl"
-                      required
-                      pattern="^[^\s@]+@duocuc\.cl$">
+                <!-- *** LÍNEA IMPORTANTE *** patrón @duocuc.cl -->
+                <input type="email"
+                       name="email"
+                       class="form-control"
+                       placeholder="tu.nombre@duocuc.cl"
+                       required
+                       pattern="^[^\s@]+@duocuc\.cl$">
                 <div class="form-text">Solo correos <strong>@duocuc.cl</strong>.</div>
                 <div class="invalid-feedback">Usa un correo válido @duocuc.cl</div>
               </div>
@@ -50,7 +61,6 @@
                 <div class="invalid-feedback">Ingresa tu contraseña.</div>
               </div>
 
-              <!-- Rol opcional (simple). Puedes ocultarlo si no lo necesitas. -->
               <div class="mb-3">
                 <label class="form-label">Rol</label>
                 <select name="role" class="form-select">
@@ -59,35 +69,38 @@
                 </select>
               </div>
 
-              <!-- Submit a ancho completo -->
+              <!-- Botón principal -->
               <div class="d-grid">
                 <button class="btn btn-primary btn-lg" type="submit">Entrar</button>
               </div>
 
-              <!-- Botón Volver atrás, bien ubicado y con separación -->
+              <!-- Botón volver atrás (historial) -->
               <div class="d-flex justify-content-end mt-3">
                 <button type="button" class="btn btn-outline-light" onclick="history.back()">Volver atrás</button>
               </div>
             </form>
 
-            <!-- Links secundarios -->
+            <!-- Enlaces secundarios -->
             <div class="d-flex flex-wrap gap-3 mt-4">
+              <!-- *** LÍNEA IMPORTANTE *** id usado por tu login.js -->
               <a href="#" class="link-light" id="linkRecuperar">¿Olvidaste tu contraseña?</a>
               <a href="registro.html" class="link-light">Crear cuenta</a>
             </div>
           </div>
         </div>
 
-        <p class="text-center mt-3 text-white-50">
-          <span class="neon-text">Insert Coin</span> • クレジット: 00
-        </p>
+        <!-- Pie pequeño tipo “arcade” -->
+        <p class="text-center mt-3 text-white-50">Insert Coin • クレジット: 00</p>
       </div>
     </div>
   </main>
 
-  <!-- Bootstrap JS -->
+  <!-- =========================================================
+       SCRIPTS
+       - Bootstrap Bundle
+       - Tu lógica mínima de login
+     ========================================================= -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
-  <!-- Lógica de login mínima -->
   <script type="module" src="assets/js/login.js"></script>
 </body>
 </html>
