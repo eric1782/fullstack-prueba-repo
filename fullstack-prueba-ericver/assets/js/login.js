@@ -3,8 +3,8 @@ import { setSession } from './auth.js';
 
 // Cuentas permitidas (mock)
 const ACCOUNTS = [
-  { email: 'di.carrillow@duocuc.cl', password: 'diego12345', role: 'admin' },
-  { email: 'eri.saavedra@duocuc.cl', password: 'eric12345',  role: 'user'  },
+  { email: 'di.carrillow@duocuc.cl', password: 'diego123', role: 'admin' },
+  { email: 'eri.saavedra@duocuc.cl', password: 'eric123',  role: 'user'  },
 ];
 
 // Helpers UI
